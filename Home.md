@@ -7,6 +7,7 @@ Python script runs each weekday morning as a cronjob
 Data from the text files (created by the macro) is being uploaded to `OnlineSave`, which should be edited only by NACO committee members. A filtered copy of this data is pulled into separate Google Sheet for the MELT team using the `IMPORTRANGE` function. This prevents errors in the main sheet and should allow editing, filtering, conditional formatting, etc. in the copy.
 * OnlineSave has one tab per calendar year
 * `OnlineSave_MELT` function (put into the first cell of a blank sheet): `=FILTER(IMPORTRANGE("https://docs.google.com/spreadsheets/d/{sheet id goes here without curly brackets}","2019!A:H"),MATCH(INDEX(IMPORTRANGE("https://docs.google.com/spreadsheets/d/{sheet id goes here without curly brackets}","2019!A:H"),0,2),melt!A:A,0))`
+* make sure that the `melt` tab has the updated list of melt team members
 
 `OnlineSave` color codes (conditional formatting):
   * gray = done
