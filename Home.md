@@ -26,5 +26,5 @@ When headings have been produced, they are either marked as `DONE` or `ok`
 * Updated NARs are counted from `OTHER` + `RPL`
 * New SARs are counted from `SERIES` + `ADD`
 * Updated SARs are counted from `SERIES` + `RPL`
-* BIBCO original and member comes from 902s of bib records
+* BIBCO original and member comes from 902s of bib records (`902$g` = 'p')
 * SACO numbers from separate, dedicated Google Sheet
