@@ -20,3 +20,11 @@ Data from the text files (created by the macro) is being uploaded to `OnlineSave
   * blue = rh
  
 When headings have been produced, they are either marked as `DONE` or `ok`
+
+**Totals**
+* New NARs are counted from `OTHER` + `ADD`
+* Updated NARs are counted from `OTHER` + `RPL`
+* New SARs are counted from `SERIES` + `ADD`
+* Updated SARs are counted from `SERIES` + `RPL`
+* BIBCO original and member comes from 902s of bib records
+* SACO numbers from separate, dedicated Google Sheet
